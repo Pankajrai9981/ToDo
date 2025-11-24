@@ -1,0 +1,111 @@
+/* Page Heading */
+h1 {
+  text-align: center;
+  margin-top: 20px;
+  color: #1d4ed8;
+  font-size: 32px;
+}
+
+/* Main Container */
+.taskList {
+  width: 90%;
+  margin: 20px auto;
+  padding: 0;
+  list-style: none;
+}
+
+/* Delete Multiple button */
+.delete-multiple {
+  background: #dc2626;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin-bottom: 15px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.delete-multiple:hover {
+  background: #b91c1c;
+}
+
+/* Table row layout */
+.task-row {
+  display: grid;
+  grid-template-columns: 60px 60px 1fr 1fr 200px;
+  align-items: center;
+  padding: 12px 10px;
+  border-bottom: 1px solid #ddd;
+  background: white;
+}
+
+/* Header Row */
+.task-row:first-of-type {
+  font-weight: bold;
+  background: #eff6ff;
+  border-top: 2px solid #3b82f6;
+  border-bottom: 2px solid #3b82f6;
+}
+
+.listheader {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+/* Table cells */
+.listItem {
+  font-size: 15px;
+  color: #333;
+  word-break: break-word;
+}
+
+/* Delete button */
+.deleteItem {
+  background: #dc2626;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+.deleteItem:hover {
+  background: #b91c1c;
+}
+
+/* Update button */
+.updateBtn {
+  background: #2563eb;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.updateBtn:hover {
+  background: #1d4ed8;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .task-row {
+    grid-template-columns: 40px 40px 1fr 1fr 150px;
+    font-size: 13px;
+  }
+
+  .updateBtn,
+  .deleteItem {
+    padding: 5px 8px;
+    font-size: 12px;
+  }
+}
+
+
+.listcontainer{
+  box-sizing: border-box;
+}
+

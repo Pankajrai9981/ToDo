@@ -1,0 +1,58 @@
+/* Navbar container */
+.navContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e40af;         /* Blue background */
+  padding: 15px 40px;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  margin: 0;
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Navbar links container */
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+}
+
+/* li wrapper (you used div inside ul, so styling this way) */
+.navLinks div {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Links */
+.listitem a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s ease;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+/* Hover effect */
+.listitem a:hover {
+  background: #2563eb;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .navContainer {
+    flex-direction: column;
+    padding: 12
+  }}
